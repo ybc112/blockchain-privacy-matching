@@ -1,0 +1,10 @@
+{
+  "network": "sepolia",
+  "contractAddress": "0xA4873b392E6Ea463f64f078dbb0780594444C362",
+  "feeRecipient": "0x5ce38CfB6698c437d76436DF6d5f30355FDE6a8c",
+  "registrationFee": "0.001",
+  "matchingFee": "0.0005",
+  "matchExpiration": "604800",
+  "deployedBy": "0x5ce38CfB6698c437d76436DF6d5f30355FDE6a8c",
+  "deployedAt": "2025-10-10T06:24:51.235Z"
+}

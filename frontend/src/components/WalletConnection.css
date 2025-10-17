@@ -1,0 +1,213 @@
+.wallet-connection {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.wallet-header h2 {
+  margin: 0 0 1.5rem 0;
+  color: #1f2937;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.error-message {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.error-message p {
+  color: #dc2626;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.wallet-error {
+  text-align: center;
+  padding: 2rem;
+}
+
+.wallet-error h3 {
+  color: #dc2626;
+  margin-bottom: 1rem;
+}
+
+.wallet-error p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.install-button {
+  display: inline-block;
+  background: #f59e0b;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.install-button:hover {
+  background: #d97706;
+}
+
+.connect-section {
+  text-align: center;
+}
+
+.connect-section p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.connect-button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  min-width: 150px;
+}
+
+.connect-button:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.connect-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.connected-section {
+  space-y: 1.5rem;
+}
+
+.account-info {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.account-address,
+.network-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.account-address:last-child,
+.network-info:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.address {
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  background: #e5e7eb;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.network {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.network.correct {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.network.incorrect {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.network-warning {
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.network-warning p {
+  color: #92400e;
+  margin: 0 0 1rem 0;
+  font-weight: 500;
+}
+
+.switch-network-button {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.switch-network-button:hover {
+  background: #d97706;
+}
+
+.wallet-actions {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.disconnect-button {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.disconnect-button:hover {
+  background: #4b5563;
+}
+
+/* 响应式设计 */
+@media (max-width: 640px) {
+  .wallet-connection {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+  
+  .account-address,
+  .network-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
